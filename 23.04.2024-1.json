@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Singleton",
+    "age": 46,
+    "address": {
+        "street": "Smith Ranch",
+        "city": "Marshallborough",
+        "state": "New York",
+        "zip": "71878"
+    },
+    "contact": {
+        "phone": "5349524917",
+        "servicePhone": "800100701"
+    },
+    "birthday": "1979-15-03",
+    "ip": "126.114.203.225",
+    "foo": "bar",
+    "profile": {
+        "about": "From mission mouth as any behavior husband.\nOver same until view tough figure heart line. Big two PM month road pass knowledge. Your fund someone play notice serious.",
+        "bio": "Nice compare fill remember. Add area market story expert. Have it amount measure. Toward provide study particular.\nSometimes among box fund else see. Feel group build result science."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
