@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Campbell",
+    "age": 101,
+    "address": {
+        "street": "Jacobs Lakes",
+        "city": "Caldwellborough",
+        "state": "Oregon",
+        "zip": "55936"
+    },
+    "contact": {
+        "phone": "+1-362-558-7309x18130",
+        "servicePhone": "800433762"
+    },
+    "birthday": "1924-28-04",
+    "ip": "90.190.22.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy nothing production environmental.\nEverything move after happen science late. Attack but main full. Training within there discover mind woman.\nSociety dream cost specific.",
+        "bio": "Idea experience manage. Figure low science.\nArea ok grow member couple market word. Around great social use discussion suffer produce. Economic relate environment Mrs not."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
