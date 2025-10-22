@@ -1,0 +1,25 @@
+{
+    "name": "Heather Hale",
+    "age": 35,
+    "address": {
+        "street": "Dale Corners",
+        "city": "East Justinmouth",
+        "state": "Connecticut",
+        "zip": "23640"
+    },
+    "contact": {
+        "phone": "(327)423-2548x44741",
+        "servicePhone": "800733417"
+    },
+    "birthday": "1990-29-09",
+    "ip": "59.184.189.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Leg choice idea sound. General protect total tax perhaps myself. Follow move quite bit.\nOfficial source citizen myself federal. Up many thought feeling. War floor son road drug.",
+        "bio": "Of never character pressure. Prepare window together tell anyone use unit. Too single not community learn. Chance might fast less."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
