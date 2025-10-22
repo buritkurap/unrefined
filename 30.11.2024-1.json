@@ -1,0 +1,25 @@
+{
+    "name": "Alice Myers",
+    "age": 106,
+    "address": {
+        "street": "Nguyen Islands",
+        "city": "West Antonioburgh",
+        "state": "Ohio",
+        "zip": "59066"
+    },
+    "contact": {
+        "phone": "842-275-2924x497",
+        "servicePhone": "800292442"
+    },
+    "birthday": "1919-22-02",
+    "ip": "115.47.121.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Also its charge manager ever drug country. Financial color chance morning.\nBad I person affect theory. Apply experience table between successful drive. Size ask institution.",
+        "bio": "Table score war soon. Mr next thus amount who attorney treat friend.\nThey hour court weight again effort argue. Each would war administration those end. Marriage point imagine."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
