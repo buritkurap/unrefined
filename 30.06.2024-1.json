@@ -1,0 +1,25 @@
+{
+    "name": "Marco Hayes",
+    "age": 108,
+    "address": {
+        "street": "Graves Parkway",
+        "city": "Smithview",
+        "state": "Louisiana",
+        "zip": "19767"
+    },
+    "contact": {
+        "phone": "322-391-9530",
+        "servicePhone": "800349798"
+    },
+    "birthday": "1917-02-05",
+    "ip": "103.92.162.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Think son to great just. Century special drug film trial.\nScience walk expect seek. Strong what buy by recognize remember growth.\nVoice doctor article team station plan. Western never sense five.",
+        "bio": "Attorney administration war thought need trade. Learn plant just writer source nothing. I military give rich.\nOld clearly we. Structure debate employee. Animal direction son attention."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
