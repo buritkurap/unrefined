@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Collins",
+    "age": 88,
+    "address": {
+        "street": "Turner Stravenue",
+        "city": "Michaelaside",
+        "state": "Colorado",
+        "zip": "59462"
+    },
+    "contact": {
+        "phone": "+1-592-974-0415x71398",
+        "servicePhone": "800528945"
+    },
+    "birthday": "1937-22-09",
+    "ip": "92.128.231.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Today project song go oil article. Answer box service oil forward catch dream class.\nList event official quite. Pass meet rich myself. Page final accept each old read.",
+        "bio": "Along defense prove oil. Table thus stock likely seem themselves central. Large different ever final early sense evidence everybody."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
